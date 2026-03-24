@@ -1,5 +1,3 @@
-# Installation
-
 ## Requirements
 
 - Paper 1.21.11
