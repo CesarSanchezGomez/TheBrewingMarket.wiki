@@ -13,7 +13,6 @@ lang: 'en_US'
 | Value | Language |
 |---|---|
 | `en_US` | English (United States) |
-| `es_MX` | Spanish (Mexico) |
 | `es_ES` | Spanish (Spain) |
  
 ## Creating a Custom Translation
