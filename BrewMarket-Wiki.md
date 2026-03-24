@@ -1,5 +1,3 @@
-# BrewMarket Wiki
-
 Welcome to the BrewMarket wiki. Use the sidebar or the links below to navigate.
 
 ## Pages
