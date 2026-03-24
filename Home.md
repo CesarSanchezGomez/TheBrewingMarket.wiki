@@ -1,14 +1,14 @@
 # BrewMarket Wiki
 
-Welcome to the official BrewMarket documentation.
+Welcome to the BrewMarket documentation.
 
-BrewMarket allows players to sell their TheBrewingProject brews through a fully customizable GUI with dynamic pricing based on brew quality.
+## Pages
 
-## 📦 Contents
+- Installation
+- Commands & Permissions
+- Configuration
+- Icons & Customization
+- Sell System
+- Localization
 
-- [Installation](Installation)
-- [Commands & Permissions](Commands-and-Permissions)
-- [Configuration](Configuration)
-- [Icons & Customization](Icons-and-Customization)
-- [Sell System](Sell-System)
-- [Localization](Localization)
+Use the sidebar to navigate through each section.
