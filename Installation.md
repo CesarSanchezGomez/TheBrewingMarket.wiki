@@ -1,10 +1,10 @@
-# Requirements
+## Requirements
 
 - Paper 1.21.11
 - Vault (with an economy provider like EssentialsX)
 - TheBrewingProject
 
-# Steps
+## Steps
 
 1. Drop `BrewMarket.jar` into your `plugins/` folder.
 2. Restart the server.
