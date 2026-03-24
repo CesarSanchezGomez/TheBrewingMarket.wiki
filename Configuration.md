@@ -1,6 +1,3 @@
-
-# Configuration
-
 The main configuration file is located at:
 
 `plugins/BrewMarket/config.yml`
