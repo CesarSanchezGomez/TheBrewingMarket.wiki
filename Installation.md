@@ -6,7 +6,7 @@
 
 ## Steps
 
-1. Drop `BrewMarket.jar` into your `plugins/` folder.
+1. Place `BrewMarket.jar` in the `plugins/` folder.
 2. Restart the server.
-3. Configure the plugin in `plugins/BrewMarket/config.yml`.
-4. Use `/brewmarket reload` to apply changes.
+3. Edit `plugins/BrewMarket/config.yml`.
+4. Run `/brewmarket reload`.
