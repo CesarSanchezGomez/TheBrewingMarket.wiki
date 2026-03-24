@@ -15,7 +15,6 @@ The language file is taken from `plugins/BrewMarket/lang/`.
 **Available languages:**
 
 - `en_US`
-- `es_MX`
 - `es_ES`
 
 You can create your own by copying an existing file.
