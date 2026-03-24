@@ -1,14 +1,16 @@
+# Commands & Permissions
+
 ## Commands
 
 | Command | Alias | Permission | Description |
 |---|---|---|---|
-| `/brewmarket` | `/bm` | `brewmarket.use` | Opens the sell GUI |
-| `/brewmarket reload` | `/bm reload` | `brewmarket.admin` | Reloads configuration |
+| /brewmarket | /bm | brewmarket.use | Opens the GUI |
+| /brewmarket reload | /bm reload | brewmarket.admin | Reload config |
 
 ## Permissions
 
 | Permission | Default | Description |
 |---|---|---|
-| `brewmarket.*` | op | Full access |
-| `brewmarket.use` | true | Use the sell GUI |
-| `brewmarket.admin` | op | Reload config |
+| brewmarket.* | op | Full access |
+| brewmarket.use | true | Use GUI |
+| brewmarket.admin | op | Reload config |
