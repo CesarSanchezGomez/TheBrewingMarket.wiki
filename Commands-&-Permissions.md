@@ -1,5 +1,3 @@
-# Commands & Permissions
-
 ## Commands
 
 | Command | Alias | Permission | Description |
